@@ -18,7 +18,7 @@ function App() {
     return (
 
         <BrowserRouter>
-
+rfce
             <nav className="navbar">
 
                 <h2>My Application</h2>
@@ -28,6 +28,7 @@ function App() {
                     <Link to="/signup">
                         <button>Signup</button>
                     </Link>
+                    rfce 
 
                     <Link to="/login">
                         <button>Login</button>
